@@ -1,0 +1,10 @@
+# The public repo gets the motion graphic only. The guest's footage, voice and
+# words (a personal health story) stay local.
+reference/
+transcript/private/
+renders/*Vorschau*
+*.wav
+
+# HyperFrames working files
+.hyperframes/
+node_modules/
