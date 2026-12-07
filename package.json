@@ -1,0 +1,23 @@
+{
+  "name": "motion-showreel",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "render:tape": "node tape-neovessels/render.cjs --out tape-neovessels/frames"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/docsensei33/motion-showreel.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/docsensei33/motion-showreel/issues"
+  },
+  "homepage": "https://github.com/docsensei33/motion-showreel#readme",
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "private": true
+}
